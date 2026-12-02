@@ -172,3 +172,7 @@ If you are interested in the development of pyDataverse, we invite you to join u
 ## PyDataverse Working Group
 
 We have formed a [pyDataverse working group](https://py.gdcc.io) to exchange ideas and collaborate on pyDataverse. There is a bi-weekly meeting planned for this purpose, and you are welcome to join us by clicking the following [WebEx meeting link](https://unistuttgart.webex.com/unistuttgart/j.php?MTID=m322473ae7c744792437ce854422e52a3). For a list of all the scheduled dates, please refer to the [Dataverse Community calendar](https://calendar.google.com/calendar/embed?src=c_udn4tonm401kgjjre4jl4ja0cs%40group.calendar.google.com&ctz=America%2FNew_York).
+
+## Videos
+
+- [pyDataverse updates and a DCAT exporter](https://harvard.zoom.us/rec/share/yPxD6rBSdwcBOs1jcwhuFqWoi8T-G3QLpAdN4naxECmeqIv3uFuiK-67Fje_lVOA.Be90OIVr0U51kjiC) on [DataverseTV](https://dataverse.org/dataversetv)
